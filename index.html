@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sales HQ</title>
+<meta name="theme-color" content="#17181B">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Sales HQ">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css?v=1">
+</head>
+<body>
+<header class="top">
+  <button class="brand" data-go="inbox" aria-label="Sales HQ inbox"><span class="mark">HQ</span><span class="word">Sales HQ</span></button>
+  <div class="mac" id="mac" role="status"></div>
+</header>
+<main id="view" tabindex="-1"><p class="loading">Loading…</p></main>
+<nav class="tabs" id="tabs" aria-label="Sections">
+  <button data-go="inbox"><b>Inbox</b><i id="badge" hidden></i></button>
+  <button data-go="pay"><b>Payments</b></button>
+  <button data-go="ads"><b>Ads</b></button>
+  <button data-go="numbers"><b>Numbers</b></button>
+  <button data-go="more"><b>More</b></button>
+</nav>
+<div class="sheet" id="sheet" hidden><div class="sheet-in" role="dialog" aria-modal="true"><div class="sheet-head"><h2 id="sheetTitle"></h2><button class="x" data-act="closeSheet" aria-label="Close">×</button></div><div id="sheetBody"></div></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="app.js?v=1"></script>
+</body>
+</html>
