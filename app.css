@@ -19,7 +19,7 @@ button { cursor: pointer; }
 a { color: inherit; }
 
 /* top bar */
-.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) var(--pad) 8px; background: var(--ink); color: #F0F1EE; }
+.top { position: sticky; top: 0; z-index: 20; display: flex; align-items: center; gap: 10px; padding: calc(8px + env(safe-area-inset-top)) var(--pad) 8px; background: #17181B; color: #F0F1EE; border-bottom: 1px solid #2B2E34; }
 .brand { display: flex; align-items: center; gap: 9px; background: none; border: 0; padding: 4px 0; color: inherit; }
 .mark { display: grid; place-items: center; width: 34px; height: 34px; background: var(--tag); color: var(--tag-ink); font-weight: 800; font-stretch: 125%; font-size: 14px; letter-spacing: -.02em; border-radius: 9px 9px 9px 2px; }
 .word { font-weight: 800; font-stretch: 118%; font-size: 19px; letter-spacing: -.01em; }
