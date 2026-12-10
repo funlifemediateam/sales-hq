@@ -158,6 +158,9 @@ details.box[open] summary { margin-bottom: 10px; }
 .x { background: none; border: 0; font-size: 30px; line-height: 1; padding: 0 4px; }
 .toast { position: fixed; left: 50%; bottom: calc(84px + env(safe-area-inset-bottom)); transform: translate(-50%, 20px); opacity: 0; pointer-events: none; z-index: 50; background: var(--ink); color: var(--paper); padding: 10px 16px; border-radius: 11px; font-weight: 600; font-size: 14.5px; max-width: 92vw; transition: .2s; }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
+.toast.act { display: flex; align-items: center; gap: 14px; }
+.toast.act.on { pointer-events: auto; }
+.toast button { background: var(--tag); color: var(--tag-ink); border: 0; border-radius: 8px; padding: 6px 13px; font-weight: 800; font-size: 14px; }
 @media (prefers-reduced-motion: reduce) { .toast { transition: none; } }
 
 .notice { border-radius: var(--r); padding: 12px 14px; background: var(--soft); font-size: 14.5px; }
